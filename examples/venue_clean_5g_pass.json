@@ -1,0 +1,12 @@
+{
+  "venue_name": "shanghai_expo_hall_b_stage",
+  "robot_count": 4,
+  "allow_6g": false,
+  "aps": [
+    {"band": "2.4g", "channel": 1, "rssi_dbm": -52, "width_mhz": 20},
+    {"band": "2.4g", "channel": 6, "rssi_dbm": -48, "width_mhz": 20},
+    {"band": "2.4g", "channel": 11, "rssi_dbm": -56, "width_mhz": 20},
+    {"band": "5g", "channel": 38, "rssi_dbm": -54, "width_mhz": 40},
+    {"band": "5g", "channel": 149, "rssi_dbm": -61, "width_mhz": 40}
+  ]
+}

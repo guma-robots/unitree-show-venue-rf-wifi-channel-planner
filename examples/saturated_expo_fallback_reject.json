@@ -1,0 +1,19 @@
+{
+  "venue_name": "crowded_trade_show_saturated_rf",
+  "robot_count": 8,
+  "allow_6g": false,
+  "aps": [
+    {"band": "2.4g", "channel": 1, "rssi_dbm": -38, "width_mhz": 20},
+    {"band": "2.4g", "channel": 1, "rssi_dbm": -42, "width_mhz": 20},
+    {"band": "2.4g", "channel": 6, "rssi_dbm": -35, "width_mhz": 20},
+    {"band": "2.4g", "channel": 6, "rssi_dbm": -41, "width_mhz": 20},
+    {"band": "2.4g", "channel": 11, "rssi_dbm": -37, "width_mhz": 20},
+    {"band": "2.4g", "channel": 11, "rssi_dbm": -44, "width_mhz": 20},
+    {"band": "5g", "channel": 42, "rssi_dbm": -34, "width_mhz": 80},
+    {"band": "5g", "channel": 42, "rssi_dbm": -38, "width_mhz": 80},
+    {"band": "5g", "channel": 155, "rssi_dbm": -36, "width_mhz": 80},
+    {"band": "5g", "channel": 155, "rssi_dbm": -39, "width_mhz": 80},
+    {"band": "5g", "channel": 165, "rssi_dbm": -33, "width_mhz": 20},
+    {"band": "5g", "channel": 165, "rssi_dbm": -37, "width_mhz": 20}
+  ]
+}
