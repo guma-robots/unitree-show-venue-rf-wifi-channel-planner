@@ -9,6 +9,19 @@
 
 A pure-Python, zero-dependency CLI for Unitree `G1 / R1 / Go2 / B2` stage-show and exhibition engineering teams. Score scanned `2.4 GHz`, `5 GHz`, and `6 GHz` venue AP occupancy before rehearsal: catch co-channel and `40/80/160 MHz` adjacent overlap, pick non-overlapping primary and backup control channels, evaluate `50 Hz` choreography packet-drop risk, and flag when to switch to wired Ethernet or onboard pre-loaded playback triggers.
 
+
+<!-- R49_2026_VISUAL_HERO:START -->
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" align="center"><img src="https://www.lllrobots.com/assets/media/real_20261218_illumina_ciie_show.webp" alt="Unitree crowded venue 5 GHz RF planning 2026"><br><sub><strong>2026 Real Hardware Field Clip</strong> · <a href="https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-show-venue-rf-wifi-channel-planner">Robots Studio Sandbox</a></sub></td>
+      <td width="50%" align="center"><img src="https://www.lllrobots.com/assets/media/real_20261218_fleet_choreography_sync.webp" alt="Unitree G1 multi-robot RF spectrum isolation 2026"><br><sub><strong>Export, Duty &amp; 48-Pt Used Guides</strong> · <a href="https://robotandpet.com/en/guides/eu-ce-vat-ddp-robot-import.html?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-show-venue-rf-wifi-channel-planner">EU CE/DDP Guide</a> · <a href="https://robotandpet.com/guides/faq.html?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-show-venue-rf-wifi-channel-planner">中文 FAQ</a></sub></td>
+    </tr>
+  </table>
+  <p><strong>30-Second Quickstart:</strong> <code>git clone https://github.com/guma-robots/unitree-show-venue-rf-wifi-channel-planner.git &amp;&amp; cd unitree-show-venue-rf-wifi-channel-planner &amp;&amp; PYTHONPATH=src python3 -m unittest discover -s tests</code></p>
+  <p><a href="https://www.lllrobots.com/daq-demo/?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-show-venue-rf-wifi-channel-planner"><strong>DAQ Center (No Login)</strong></a> · <a href="https://www.lllrobots.com/motion-demo/?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-show-venue-rf-wifi-channel-planner"><strong>Motion Studio Demo</strong></a> · <a href="https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-show-venue-rf-wifi-channel-planner"><strong>GUMA Fleet Quote</strong></a> · <a href="https://robotandpet.com/en/guides/brand-unitree.html?utm_source=github&utm_medium=readme_r49&utm_campaign=unitree-show-venue-rf-wifi-channel-planner"><strong>JiFuBao Unitree 48-Pt Guide</strong></a></p>
+</div>
+<!-- R49_2026_VISUAL_HERO:END -->
 ## Band Scoring & Fallback Gates
 
 | Band | Candidate Channels | Overlap & Congestion Scoring | Fallback Trigger |
