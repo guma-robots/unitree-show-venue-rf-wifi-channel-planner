@@ -1,9 +1,16 @@
 # Unitree Show Venue RF & Wi-Fi Channel Planner (`unitree-show-venue-rf-wifi-channel-planner`)
 
 <!-- JIFUBAO_TOP_DESK:START -->
-> **Overseas New Unitree / Event Rental (EXW-DDP, custom quote · `400-160-6010`)**: [**Wholesale Quote**](https://www.lllrobots.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-show-venue-rf-wifi-channel-planner) | [**Event Rental**](https://www.lllrobots.com/en/services/robot-rental.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-show-venue-rf-wifi-channel-planner) *(H1-2/H2/H2-X for research & static display only; stage choreography uses G1/R1)*
-> **48-Pt Inspected Used Unitree Export (`400-110-1606`)**: [**JiFuBao (`robotandpet.com`)**](https://robotandpet.com/guides/brand-unitree.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-show-venue-rf-wifi-channel-planner) — live Shanghai bench-test video & battery health logs
-> **Custom Enterprise Dev & Shanghai Tech Tour**: [**G1/R1 Event Choreography & Showroom Venue Dev**](https://www.lllrobots.com/motion-studio.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-show-venue-rf-wifi-channel-planner) | [**Book Shanghai Showroom / Overseas Tech Tour**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-show-venue-rf-wifi-channel-planner)
+> **Direct Hardware & Engineering Desk**: WhatsApp [**`+86 199 0379 9558`**](https://wa.me/8619903799558) | [**Direct Quote & Email Desk**](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-show-venue-rf-wifi-channel-planner) | CN `400-160-6010` / Used `400-110-1606`
+> **New Unitree Export & Event Rental (EXW-DDP, custom quote)**: [**goomrobot.com Wholesale Quote**](https://goomrobot.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-show-venue-rf-wifi-channel-planner) | [**Event Rental**](https://goomrobot.com/en/services/robot-rental.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-show-venue-rf-wifi-channel-planner) *(H1-2/H2/H2-X research & static display only; stage choreography uses G1/R1)*
+> **48-Pt Inspected Used Unitree Export**: [**JiFuBao (`robotandpet.com`) 48-Pt Video Inspection**](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-show-venue-rf-wifi-channel-planner) | [**Unitree Stock Guide**](https://robotandpet.com/guides/brand-unitree.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-show-venue-rf-wifi-channel-planner)
+> **Custom Dev & Shanghai Showroom**: [**G1 / R1 Event Choreography & Venue RF Dev**](https://www.lllrobots.com/motion-studio.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-show-venue-rf-wifi-channel-planner) | [**Book Shanghai Showroom Visit**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top_r66&utm_campaign=unitree-show-venue-rf-wifi-channel-planner)
+
+| Quick Spec | Verified Engineering Scope |
+|---|---|
+| **Target Hardware** | Unitree G1 / R1 multi-robot show fleets (no H2 dance) *(B2/B2-W standard IP67 != B2-Ex)* |
+| **Core Stack** | 5 GHz Wi-Fi channel allocation & venue RF interference planner |
+| **Local Verification** | `python3 -m unittest discover -s tests` |
 <!-- JIFUBAO_TOP_DESK:END -->
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
